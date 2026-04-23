@@ -1,0 +1,33 @@
+## .gitignore for .NET projects
+# Build folders
+bin/
+obj/
+
+# Visual Studio / Rider
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+
+# Dotnet publish
+publish/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / local configuration
+secrets.json
+appsettings.*.Development.json
+
+# Optional: keep appsettings.json in repo if it contains non-secret defaults
+# appsettings.json
